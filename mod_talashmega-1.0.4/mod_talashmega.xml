@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+<name>MOD_TALASHMEGA</name><version>1.0.4</version><author>OpenAI</author><creationDate>2026-08-24</creationDate><license>GNU General Public License version 2 or later</license><description>MOD_TALASHMEGA_DESC</description>
+<namespace path="src">TalashMega\Module\Talashmega</namespace>
+<files><folder module="mod_talashmega">services</folder><folder>src</folder><folder>tmpl</folder><folder>language</folder></files>
+<languages folder="language"><language tag="fa-IR">fa-IR/mod_talashmega.ini</language><language tag="fa-IR">fa-IR/mod_talashmega.sys.ini</language><language tag="en-GB">en-GB/mod_talashmega.ini</language><language tag="en-GB">en-GB/mod_talashmega.sys.ini</language></languages>
+<media destination="mod_talashmega" folder="media"><filename>joomla.asset.json</filename><folder>css</folder><folder>js</folder></media>
+<config><fields name="params"><fieldset name="basic" label="MOD_TALASHMEGA_BASIC"><field name="menu_id" type="number" default="1" min="1" label="MOD_TALASHMEGA_MENU_ID" description="MOD_TALASHMEGA_MENU_ID_DESC"/><field name="breakpoint" type="number" default="980" min="700" max="1600" label="MOD_TALASHMEGA_BREAKPOINT"/></fieldset></fields></config>
+</extension>

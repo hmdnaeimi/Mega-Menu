@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <fieldset name="basic" label="COM_TALASHMEGA_CONFIG">
+    <field name="sample_position" type="text" default="menu" label="COM_TALASHMEGA_SAMPLE_POSITION" description="COM_TALASHMEGA_SAMPLE_POSITION_DESC" />
+    <field name="breakpoint" type="number" default="980" min="700" max="1600" label="COM_TALASHMEGA_BREAKPOINT" />
+  </fieldset>
+</config>

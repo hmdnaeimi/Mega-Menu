@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
+  "name": "mod_talashmega",
+  "version": "1.0.4",
+  "assets": [
+    {"name":"mod_talashmega.style","type":"style","uri":"mod_talashmega/talashmega.css","version":"1.0.4"},
+    {"name":"mod_talashmega.script","type":"script","uri":"mod_talashmega/talashmega.js","attributes":{"defer":true},"version":"1.0.4"}
+  ]
+}
